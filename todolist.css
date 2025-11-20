@@ -1,0 +1,108 @@
+/* General Reset */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* Body background */
+body{
+  background: #f4f4f4;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Heading */
+h2{
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+  color: #333;
+}
+
+/* Input Fields */
+input{
+  padding: 10px 14px;
+  margin-right: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus{
+  border-color: #007bff;
+  box-shadow: 0 0 5px #007bff55;
+}
+
+/* Add Button */
+.add-button{
+  padding: 10px 18px;
+  background: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.add-button:hover{
+  background: #218838;
+}
+
+/* Result List Container */
+.js-result, .show-result{
+  margin-top: 25px;
+  width: 100%;
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+/* Each Todo Item */
+.todo-item{
+  background: white;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+/* Text inside item */
+.todo-text{
+  font-size: 18px;
+  color: #333;
+}
+
+/* Delete Button */
+.delete-btn{
+  padding: 6px 12px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.delete-btn:hover{
+  background: #c82333;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px; /* <-- SPACE BETWEEN TASK & DATE */
+}
+
+.task {
+  font-weight: 600;
+}
+
+.date {
+  color: #555;
+}
